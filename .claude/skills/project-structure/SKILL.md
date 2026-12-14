@@ -85,4 +85,11 @@ adb shell monkey -p com.example.flutter_application_1 -c android.intent.category
 adb exec-out screencap -p > 스크래치패드/x.png   # 폰 화면이 켜져 있어야 한다
 ```
 
+## 배포
+
+- GitHub: AnemoneCoronaria/film-hanjang (공개). README(사용법·화면), docs/ARCHITECTURE.md(구조도), docs/images(화면 캡처)
+- 앱 ID com.filmhanjang.camera. 릴리스 서명 키 android/app/film-release.jks + android/key.properties (git에 안 올림)
+- 새 버전: pubspec version 올리기 → flutter build apk --release → gh release create vX.Y.Z <apk>
+- 커밋 이메일은 GitHub noreply (저장소 git config). 화면 캡처는 개인 화면·얼굴이 안 보이게 확인 후 올린다
+
 adb 위치: ~/Library/Android/sdk/platform-tools/adb. 사용자가 폰을 쓰는 중이면 adb로 누르지 않는다.
